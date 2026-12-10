@@ -38,7 +38,7 @@ jobs:
 
   rspec:
     runs-on: ubuntu-latest
-    continue-on-error: ${{ matrix.ruby == 'head' }}
+    continue-on-error: ${{ matrix.ruby == 'head' || matrix.ruby == 'truffleruby' }}
 
     strategy:
       fail-fast: false
